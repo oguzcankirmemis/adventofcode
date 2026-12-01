@@ -5,6 +5,9 @@ build/
 !**/src/test/**/build/
 **/src/main/resources/input_day*.txt
 
+### MSVC ###
+*.obj
+
 ### Zig/Go ###
 .zig-cache/
 zig-out/
