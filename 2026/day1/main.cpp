@@ -7,14 +7,14 @@
 
 int main() {
     std::string input;
-    std::ifstream InputFile("./inputs/example.txt");
+    std::ifstream inputFile("./inputs/example.txt");
     std::unordered_map<int, int> frequencies;
     std::vector<int> mostFrequent = { -1, -1, -1 };
     std::vector<int> mostCounts = { 0, 0, 0 };
     std::vector<int> leastFrequent = { -1, -1, -1 };
     std::vector<int> leastCounts = { INT_MAX, INT_MAX, INT_MAX };
 
-    while (std::getline(InputFile, input)) {
+    while (std::getline(inputFile, input)) {
 
         int item = std::stoi(input);
         if (frequencies.find(item) == frequencies.end()) {
@@ -48,7 +48,7 @@ int main() {
             }
         }
     }
-    InputFile.close();
+    inputFile.close();
 
     int solution1 = 1;
     for (int i = 0; i < mostFrequent.size(); i++) {
